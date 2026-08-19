@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Handoff"
+  short_description: "Carry a long task into a fresh chat"
+  default_prompt: "Use $session-handoff to save or resume the current workstream."
